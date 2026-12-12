@@ -22343,5 +22343,223 @@
             }
         ],
         "NextJackpotId": null
+    },
+    {
+        "Date": "2026-11-29T22:12:01.678Z",
+        "JackpotId": 210,
+        "Events": [
+            {
+                "Home": "Udinese Calcio",
+                "Away": "ACF Fiorentina",
+                "Score": "1:0",
+                "Result": "Home"
+            },
+            {
+                "Home": "St. Truidense VV",
+                "Away": "KRC Genk",
+                "Score": "3:3",
+                "Result": "Draw"
+            },
+            {
+                "Home": "Antalyaspor",
+                "Away": "Fatih Karagumruk Istanbul",
+                "Score": "3:0",
+                "Result": "Home"
+            },
+            {
+                "Home": "FC Sudtirol Bolzano",
+                "Away": "Mantova 1911",
+                "Score": "0:2",
+                "Result": "Away"
+            },
+            {
+                "Home": "Fulham FC",
+                "Away": "AFC Bournemouth",
+                "Score": "1:2",
+                "Result": "Away"
+            },
+            {
+                "Home": "SC Freiburg",
+                "Away": "RB Leipzig",
+                "Score": "2:2",
+                "Result": "Draw"
+            },
+            {
+                "Home": "RCD Mallorca",
+                "Away": "CD Castellon",
+                "Score": "0:0",
+                "Result": "Draw"
+            },
+            {
+                "Home": "FC Sion",
+                "Away": "Young Boys Bern",
+                "Score": "0:1",
+                "Result": "Away"
+            },
+            {
+                "Home": "FC Salzburg",
+                "Away": "LASK Linz",
+                "Score": "1:1",
+                "Result": "Draw"
+            },
+            {
+                "Home": "Sandefjord Fotball",
+                "Away": "Tromsoe IL",
+                "Score": "2:2",
+                "Result": "Draw"
+            },
+            {
+                "Home": "IK Start",
+                "Away": "Sarpsborg 08",
+                "Score": "2:1",
+                "Result": "Home"
+            },
+            {
+                "Home": "Toulouse FC",
+                "Away": "Stade Rennais FC",
+                "Score": "3:2",
+                "Result": "Home"
+            },
+            {
+                "Home": "Sampdoria Genoa",
+                "Away": "US Cremonese",
+                "Score": "1:2",
+                "Result": "Away"
+            },
+            {
+                "Home": "FC Koper",
+                "Away": "NK Celje",
+                "Score": "1:1",
+                "Result": "Draw"
+            },
+            {
+                "Home": "RC Celta de Vigo",
+                "Away": "Villarreal CF",
+                "Score": "1:2",
+                "Result": "Away"
+            },
+            {
+                "Home": "Borussia Dortmund",
+                "Away": "Bayer Leverkusen",
+                "Score": "1:2",
+                "Result": "Away"
+            },
+            {
+                "Home": "Olympique Lyon",
+                "Away": "AS Monaco",
+                "Score": "1:3",
+                "Result": "Away"
+            }
+        ],
+        "NextJackpotId": "6e258a73-fb60-456f-aa52-dbd10b7776f0"
+    },
+    {
+        "Date": "2026-12-08T07:47:31.360Z",
+        "JackpotId": 211,
+        "Events": [
+            {
+                "Home": "Stoke City",
+                "Away": "Queens Park Rangers",
+                "Score": "1:0",
+                "Result": "Home"
+            },
+            {
+                "Home": "Calcio Padova",
+                "Away": "L.R. Vicenza",
+                "Score": "1:1",
+                "Result": "Draw"
+            },
+            {
+                "Home": "FC Thun",
+                "Away": "FC Luzern",
+                "Score": "3:3",
+                "Result": "Draw"
+            },
+            {
+                "Home": "Nottingham Forest",
+                "Away": "Brighton & Hove Albion",
+                "Score": "0:0",
+                "Result": "Draw"
+            },
+            {
+                "Home": "Everton FC",
+                "Away": "Fulham FC",
+                "Score": "2:2",
+                "Result": "Draw"
+            },
+            {
+                "Home": "FC Vizela",
+                "Away": "SC Farense",
+                "Score": "0:1",
+                "Result": "Away"
+            },
+            {
+                "Home": "Estrela Amadora",
+                "Away": "Gil Vicente Barcelos",
+                "Score": "1:0",
+                "Result": "Home"
+            },
+            {
+                "Home": "ADO Den Haag",
+                "Away": "Excelsior Rotterdam",
+                "Score": "PD:2",
+                "Result": "Away"
+            },
+            {
+                "Home": "Kristiansund BK",
+                "Away": "Lillestroem SK",
+                "Score": "4:0",
+                "Result": "Home"
+            },
+            {
+                "Home": "Kongsvinger IL Toppfotball",
+                "Away": "Stabaek IF",
+                "Score": "2:1",
+                "Result": "Home"
+            },
+            {
+                "Home": "KFUM Oslo",
+                "Away": "Fredrikstad FK",
+                "Score": "2:1",
+                "Result": "Home"
+            },
+            {
+                "Home": "Hellas Verona",
+                "Away": "Palermo FC",
+                "Score": "2:2",
+                "Result": "Draw"
+            },
+            {
+                "Home": "GKS Piast Gliwice",
+                "Away": "Jagiellonia Bialystok",
+                "Score": "0:1",
+                "Result": "Away"
+            },
+            {
+                "Home": "Getafe CF",
+                "Away": "Valencia CF",
+                "Score": "0:3",
+                "Result": "Away"
+            },
+            {
+                "Home": "Sporting Gijon",
+                "Away": "Granada CF",
+                "Score": "0:0",
+                "Result": "Draw"
+            },
+            {
+                "Home": "AD Ceuta",
+                "Away": "Albacete Balompie",
+                "Score": "0:0",
+                "Result": "Draw"
+            },
+            {
+                "Home": "HamKam",
+                "Away": "Sandefjord Fotball",
+                "Score": "3:3",
+                "Result": "Draw"
+            }
+        ],
+        "NextJackpotId": null
     }
 ]
