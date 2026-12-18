@@ -22561,5 +22561,113 @@
             }
         ],
         "NextJackpotId": null
+    },
+    {
+        "Date": "2026-12-13T22:06:27.762Z",
+        "JackpotId": 212,
+        "Events": [
+            {
+                "Home": "Fulham FC",
+                "Away": "Brentford FC",
+                "Score": "0:2",
+                "Result": "Away"
+            },
+            {
+                "Home": "US Lecce",
+                "Away": "Sassuolo Calcio",
+                "Score": "0:1",
+                "Result": "Away"
+            },
+            {
+                "Home": "FC Metz",
+                "Away": "Stade Reims",
+                "Score": "1:2",
+                "Result": "Away"
+            },
+            {
+                "Home": "OGC Nice",
+                "Away": "Racing Club De Lens",
+                "Score": "1:2",
+                "Result": "Away"
+            },
+            {
+                "Home": "Sunderland AFC",
+                "Away": "Nottingham Forest",
+                "Score": "2:2",
+                "Result": "Draw"
+            },
+            {
+                "Home": "FC Lorient",
+                "Away": "Lille OSC",
+                "Score": "2:0",
+                "Result": "Home"
+            },
+            {
+                "Home": "FSV Mainz",
+                "Away": "SC Freiburg",
+                "Score": "1:4",
+                "Result": "Away"
+            },
+            {
+                "Home": "Granada CF",
+                "Away": "Girona FC",
+                "Score": "0:0",
+                "Result": "Draw"
+            },
+            {
+                "Home": "RC Deportivo de A Coruna",
+                "Away": "Athletic Bilbao",
+                "Score": "1:1",
+                "Result": "Draw"
+            },
+            {
+                "Home": "Casa Pia Lisbon",
+                "Away": "Nacional da Madeira",
+                "Score": "0:1",
+                "Result": "Away"
+            },
+            {
+                "Home": "Lillestroem SK",
+                "Away": "Tromsoe IL",
+                "Score": "0:3",
+                "Result": "Away"
+            },
+            {
+                "Home": "Stade Rennais FC",
+                "Away": "AS Monaco",
+                "Score": "4:2",
+                "Result": "Home"
+            },
+            {
+                "Home": "GKS Katowice",
+                "Away": "Wisla Krakow",
+                "Score": "5:3",
+                "Result": "Home"
+            },
+            {
+                "Home": "PAOK Thessaloniki",
+                "Away": "Panathinaikos Athens",
+                "Score": "1:2",
+                "Result": "Away"
+            },
+            {
+                "Home": "Cordoba CF",
+                "Away": "CD Castellon",
+                "Score": "1:4",
+                "Result": "Away"
+            },
+            {
+                "Home": "KAA Gent",
+                "Away": "St. Truidense VV",
+                "Score": "2:2",
+                "Result": "Draw"
+            },
+            {
+                "Home": "SSC Napoli",
+                "Away": "AC Milan",
+                "Score": "1:1",
+                "Result": "Draw"
+            }
+        ]
     }
 ]
