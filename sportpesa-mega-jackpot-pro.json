@@ -22669,5 +22669,221 @@
                 "Result": "Draw"
             }
         ]
+    },
+    {
+        "Date": "2026-12-20T22:45:48.260Z",
+        "JackpotId": 213,
+        "Events": [
+            {
+                "Home": "AC Milan",
+                "Away": "Como 1907",
+                "Score": "1:1",
+                "Result": "Draw"
+            },
+            {
+                "Home": "CA Osasuna",
+                "Away": "Villarreal CF",
+                "Score": "1:3",
+                "Result": "Away"
+            },
+            {
+                "Home": "RB Leipzig",
+                "Away": "Borussia Dortmund",
+                "Score": "2:0",
+                "Result": "Home"
+            },
+            {
+                "Home": "VfL Bochum",
+                "Away": "1. FC Magdeburg",
+                "Score": "2:3",
+                "Result": "Away"
+            },
+            {
+                "Home": "Albacete Balompie",
+                "Away": "RCD Mallorca",
+                "Score": "1:1",
+                "Result": "Draw"
+            },
+            {
+                "Home": "Colchester United",
+                "Away": "Fleetwood Town",
+                "Score": "0:1",
+                "Result": "Away"
+            },
+            {
+                "Home": "SC Cambuur",
+                "Away": "FC Groningen",
+                "Score": "1:2",
+                "Result": "Away"
+            },
+            {
+                "Home": "Sunderland AFC",
+                "Away": "Crystal Palace",
+                "Score": "2:2",
+                "Result": "Draw"
+            },
+            {
+                "Home": "Venezia FC",
+                "Away": "AC Monza",
+                "Score": "1:2",
+                "Result": "Away"
+            },
+            {
+                "Home": "FC Uta Arad",
+                "Away": "FC Universitatea Cluj",
+                "Score": "2:3",
+                "Result": "Away"
+            },
+            {
+                "Home": "Nacional da Madeira",
+                "Away": "Moreirense FC",
+                "Score": "1:1",
+                "Result": "Draw"
+            },
+            {
+                "Home": "FC Fleury 91",
+                "Away": "US Concarneau",
+                "Score": "1:2",
+                "Result": "Away"
+            },
+            {
+                "Home": "Getafe CF",
+                "Away": "Levante UD",
+                "Score": "1:0",
+                "Result": "Home"
+            },
+            {
+                "Home": "KVC Westerlo",
+                "Away": "KAA Gent",
+                "Score": "3:2",
+                "Result": "Home"
+            },
+            {
+                "Home": "Schalke 04",
+                "Away": "Borussia Monchengladbach",
+                "Score": "2:1",
+                "Result": "Home"
+            },
+            {
+                "Home": "Atalanta BC",
+                "Away": "SSC Napoli",
+                "Score": "2:2",
+                "Result": "Draw"
+            },
+            {
+                "Home": "Santa Clara Azores",
+                "Away": "Vitoria SC Guimaraes",
+                "Score": "1:1",
+                "Result": "Draw"
+            }
+        ]
+    },
+    {
+        "Date": "2026-12-26T17:31:23.596Z",
+        "JackpotId": 214,
+        "Events": [
+            {
+                "Home": "Tottenham Hotspur",
+                "Away": "AFC Bournemouth",
+                "Score": "1:0",
+                "Result": "Home"
+            },
+            {
+                "Home": "Preston North End",
+                "Away": "Derby County",
+                "Score": "1:1",
+                "Result": "Draw"
+            },
+            {
+                "Home": "Dundee FC",
+                "Away": "St Mirren FC",
+                "Score": "3:2",
+                "Result": "Home"
+            },
+            {
+                "Home": "Falkirk FC",
+                "Away": "Dundee United",
+                "Score": "0:1",
+                "Result": "Away"
+            },
+            {
+                "Home": "St. Johnstone FC",
+                "Away": "Aberdeen FC",
+                "Score": "2:3",
+                "Result": "Away"
+            },
+            {
+                "Home": "Peterborough United",
+                "Away": "Wycombe Wanderers",
+                "Score": "2:1",
+                "Result": "Home"
+            },
+            {
+                "Home": "Oldham Athletic",
+                "Away": "York City FC",
+                "Score": "5:1",
+                "Result": "Home"
+            },
+            {
+                "Home": "Exeter City",
+                "Away": "Newport County",
+                "Score": "0:2",
+                "Result": "Away"
+            },
+            {
+                "Home": "Crawley Town",
+                "Away": "Gillingham FC",
+                "Score": "2:2",
+                "Result": "Draw"
+            },
+            {
+                "Home": "Bristol Rovers",
+                "Away": "Walsall FC",
+                "Score": "1:2",
+                "Result": "Away"
+            },
+            {
+                "Home": "Salford City",
+                "Away": "Grimsby Town",
+                "Score": "1:1",
+                "Result": "Draw"
+            },
+            {
+                "Home": "Scunthorpe United",
+                "Away": "Altrincham FC",
+                "Score": "0:3",
+                "Result": "Away"
+            },
+            {
+                "Home": "Slough Town",
+                "Away": "Maidenhead United FC",
+                "Score": "1:0",
+                "Result": "Home"
+            },
+            {
+                "Home": "Walton and Hersham FC",
+                "Away": "Hampton & Richmond Borough",
+                "Score": "2:1",
+                "Result": "Home"
+            },
+            {
+                "Home": "Chorley FC",
+                "Away": "Morecambe FC",
+                "Score": "0:0",
+                "Result": "Draw"
+            },
+            {
+                "Home": "Worksop Town",
+                "Away": "Hednesford Town",
+                "Score": "2:3",
+                "Result": "Away"
+            },
+            {
+                "Home": "KV Kortrijk",
+                "Away": "Cercle Brugge",
+                "Score": "0:1",
+                "Result": "Away"
+            }
+        ]
     }
 ]
